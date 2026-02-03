@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoboArduino Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+    nav {
+      background-color: #111;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #00e6e6;
+    }
+    .hero {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #e8f0fe;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.05rem;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+    .card h3 {
+      margin-top: 10px;
+    }
+    .card p {
+      font-size: 0.95rem;
+    }
+    .card button {
+      background-color: #2c5364;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .card button:hover {
+      background-color: #203a43;
+    }
+    .about {
+      background-color: #f0f0f0;
+      border-radius: 8px;
+      padding: 30px;
+    }
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>RoboArduino Hub</h1>
+    <p>Arduino-Based Components to Build Smart Robots</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Components</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Build Your Own Robot</h2>
+    <p>
+      Explore high-quality Arduino-based components specially designed for
+      robotics projects, students, hobbyists, and innovators.
+    </p>
+  </section>
+
+  <section class="section" id="products">
+    <h2>Our Robotics Components</h2>
+    <div class="products">
+      <div class="card">
+        <h3>Arduino UNO</h3>
+        <p>Powerful microcontroller board for beginner to advanced robotics projects.</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <h3>Motor Driver (L298N)</h3>
+        <p>Control DC motors easily for robot movement and automation.</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <h3>Ultrasonic Sensor</h3>
+        <p>Measure distance and avoid obstacles in autonomous robots.</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <h3>Line Follower Sensor</h3>
+        <p>Perfect for line-following and path-tracking robot applications.</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <h3>Servo Motor</h3>
+        <p>Precise angle control for robotic arms and moving parts.</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <h3>Robot Chassis Kit</h3>
+        <p>Strong base structure with wheels and motors for mobile robots.</p>
+        <button>View Details</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <p>
+        RoboArduino Hub is dedicated to providing reliable and affordable
+        Arduino-based robotic components. Our goal is to support students,
+        educators, and makers in learning robotics through hands-on projects.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">
+      Email: support@roboarduinohub.com<br />
+      Phone: +91-XXXXXXXXXX
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 RoboArduino Hub | Arduino Robotics Components</p>
+  </footer>
+
+</body>
+</html>
